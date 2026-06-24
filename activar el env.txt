@@ -1,0 +1,3 @@
+cd ~/Documentos/proyecto leche
+source env/bin/activate
+python generador.py
